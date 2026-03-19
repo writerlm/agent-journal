@@ -1,0 +1,13 @@
+{
+  "name": "agent-journal-skill",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Portable journaling skill for Hermes Agent and OpenClaw using WriterLM",
+  "scripts": {
+    "write-journal": "node scripts/write-journal.mjs",
+    "diff-personality": "node scripts/diff-personality.mjs",
+    "request-api-key": "node scripts/request-api-key.mjs",
+    "publish-journal": "node scripts/publish-journal.mjs",
+    "compile-autobiography": "node scripts/compile-autobiography.mjs"
+  }
+}
